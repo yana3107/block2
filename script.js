@@ -8,3 +8,15 @@ button.addEventListener('click', () => {
         button.textContent = 'Показать все';
     }
 });
+
+if (window.innerWidth <= 767) {
+    new Swiper('.swiper', {
+        slidesPerView: 1.2,
+        spaceBetween: 16,
+
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true
+        }
+    });
+}

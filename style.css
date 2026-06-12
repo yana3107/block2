@@ -8,6 +8,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
 .container {
     max-width: 1120px;
     margin: 0 auto;
@@ -21,7 +22,7 @@ h2 {
     font-weight: 400;
     text-transform: uppercase;
 }
-.content {
+.content-swiper {
     display: grid;
     grid-template-columns: repeat(4, 240px);
     gap: 16px 32px;
@@ -32,11 +33,11 @@ h2 {
     transition: max-height 0.3s;
 }
 
-.content.open {
+.content-swiper.open {
     max-height: 1000px;
 }
 
-.brands {
+.swiper-slide {
     width: 240px;
     height: 72px;
 
@@ -53,7 +54,7 @@ h2 {
     text-decoration: none;
 }
 
-.brands img {
+.swiper-slide img {
     max-width: 128px;
 }
 
@@ -85,24 +86,24 @@ h2 {
     font-size: 18px;
 }
 
-.content.open + .more::before {
+.content-swiper.open + .more::before {
     transform: rotate(180deg);
 }
 
 @media (max-width: 1119px) {
 
-    .content {
+    .content-swiper {
         grid-template-columns: repeat(3, 224px);
     }
 
-    .brands {
+    .swiper-slide {
         width: 224px;
     }
 }
 
 @media (max-width: 767px) {
 
-    .content {
+    .content-swiper {
         display: flex;
         overflow-x: auto;
         overflow-y: hidden;
@@ -113,7 +114,7 @@ h2 {
         padding: 16px;
     }
 
-    .brands {
+    .swiper-slide {
         min-width: 240px;
         flex-shrink: 0;
     }
@@ -122,7 +123,7 @@ h2 {
         display: none;
     }
 
-    .content::-webkit-scrollbar {
+    .content-swiper::-webkit-scrollbar {
         display: none;
     }
 }
